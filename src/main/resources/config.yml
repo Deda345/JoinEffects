@@ -1,0 +1,35 @@
+# JoinEffects Configuration
+
+# Title shown to the player on join
+title:
+  enabled: true
+  main: "&6Welcome back, &e%player%!"
+  subtitle: "&7Enjoy your stay!"
+  fade-in: 10
+  stay: 40
+  fade-out: 10
+
+# Firework launched at player on join
+firework:
+  enabled: true
+  colors:
+    - YELLOW
+    - ORANGE
+  type: BALL_LARGE
+
+# Sound played on join
+sound:
+  enabled: true
+  name: ENTITY_PLAYER_LEVELUP
+  volume: 1.0
+  pitch: 1.0
+
+# Join message in chat
+message:
+  enabled: true
+  format: "&8[&a+&8] &7%player% &ahas joined the server!"
+
+# VIP players get extra effects
+vip:
+  firework-count: 3
+  title: "&d Welcome, &5VIP &d%player%!"

@@ -1,0 +1,18 @@
+name: JoinEffects
+version: 1.0.0
+main: com.dev.joineffects.JoinEffects
+api-version: '1.20'
+description: Customizable join effects - titles, fireworks, sounds, and more!
+author: AquaDev
+commands:
+  joineffects:
+    description: Toggle your join effects
+    usage: /joineffects
+    aliases: [je]
+permissions:
+  joineffects.use:
+    description: Allows toggling join effects
+    default: true
+  joineffects.vip:
+    description: VIP join effects
+    default: op
